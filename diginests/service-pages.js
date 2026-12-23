@@ -1,6 +1,6 @@
 /* ==========================================================================
    DigiNests — service page interactions
-   Used ONLY by: seo-services-shimla, google-ads-shimla,
+   Used ONLY by: seo-services-in-shimla, google-ads-shimla,
                  social-media-marketing-shimla, content-marketing-shimla
    Loads after script.js. Every enhancement degrades gracefully without JS.
    ========================================================================== */
